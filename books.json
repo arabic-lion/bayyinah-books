@@ -1,703 +1,1051 @@
 {
- "format": 1,
+ "format": 2,
  "codec": "codec1.bin",
- "base": "https://github.com/arabic-lion/bayyinah-books/releases/download/books-1/",
+ "base": "https://github.com/arabic-lion/bayyinah-books/releases/download/books-2/",
  "books": [
   {
    "id": 84,
    "name": "المصنف - عبد الرزاق - ط التأصيل الثانية",
    "file": "84.byb",
-   "size": 3974349,
-   "sha256": "1b1e4c5ba7e45b29f4e6d0b67175fe50de5c2410fdcf5e93b82dec2a7566ba17",
-   "pages": 5444
+   "size": 1707311,
+   "sha256": "ddb0c58009ee99765539c3068fb1e6241fa1b7ea6018e326acb0b9ae51ed4591",
+   "pages": 5444,
+   "bkz": "368493c3af667b996a08111138cdfdd560eaea4d1db95d1c921fd9e2fa1d1592",
+   "bkz_size": 2148378,
+   "words": "8b7ff6fe7ca54ce541ddf423a31881a3f48456a09e1b014957fea2d386a3348c",
+   "words_size": 1287365
   },
   {
    "id": 137,
    "name": "فتح الباري لابن رجب",
    "file": "137.byb",
-   "size": 1974906,
-   "sha256": "5e9891de27c151189a2e2e969b3171225f7376a3540ed8ea2e38a413cf247476",
-   "pages": 4834
+   "size": 794536,
+   "sha256": "e7b033dbf247c18a4884bdb26936df60c990105bdc59852f2351155ea0be34ff",
+   "pages": 4834,
+   "bkz": "a561d7fcb1f6685188eaeeda5e367d67555c25e25173a5887988333dd641ee85",
+   "bkz_size": 963967,
+   "words": "ba22917b6c78b1843a39e6fc3feddd558139b4fa58818ea6992918317949c955",
+   "words_size": 651890
   },
   {
    "id": 151,
    "name": "شرح عمدة الفقه - ابن تيمية - ط عطاءات العلم",
    "file": "151.byb",
-   "size": 2324597,
-   "sha256": "ee8a936b9ad2da45ec422a4594e251e521da43638f02e4ac599488a69d03bea9",
-   "pages": 3320
+   "size": 991638,
+   "sha256": "5d2a2e684c9c2c780e1d4dcbc3d05bed5aa1ec72b0f4a8278f51b9ea6b39ce45",
+   "pages": 3320,
+   "bkz": "d40af9d7be000dd6c813a853aa6481d304e25db4cfe3ac6b192d38f068677394",
+   "bkz_size": 1155771,
+   "words": "cbc292bd646dfa4b0793cda5d581207f27b474778852dc5fd41abbe9b40f1e97",
+   "words_size": 710765
   },
   {
    "id": 197,
    "name": "زاد المعاد في هدي خير العباد - ط عطاءات العلم",
    "file": "197.byb",
-   "size": 3042263,
-   "sha256": "a2c72a20c5ede735ee7beafb3a6055de20e60349bfe7db9f16a83296aa076897",
-   "pages": 3983
+   "size": 1346204,
+   "sha256": "933523ae8d3e4b241b6da899a2842967e092d97363ad1c91ba3e9f7afe937a79",
+   "pages": 3983,
+   "bkz": "e586aea70b76c62bc771a0d72759db24e1a28cd2c3843e2c8d843a3d9cae3721",
+   "bkz_size": 1616140,
+   "words": "ddd8d0480606042be83c097e5d09df5149b367238448aa8b62b1a9807da3d9be",
+   "words_size": 1047503
   },
   {
    "id": 253,
    "name": "الصلاة - ابن القيم - ط عطاءات العلم",
    "file": "253.byb",
-   "size": 425505,
-   "sha256": "8bcdc780e71142bf0dcf3c5176f4ba1234b55d742149a0f28bda9279f8905973",
-   "pages": 501
+   "size": 148899,
+   "sha256": "40974138e31831b60c91830c051a435c13eaeb4a26ecb249f5524af8cbaee6ed",
+   "pages": 501,
+   "bkz": "d3677ebbfd8aa8d4c0013f401daa5a6eff45ad0be9d1458f5fa8984f46ef8df3",
+   "bkz_size": 165330,
+   "words": "04bf00152e2da96b2d97bcaa71013a7ee944195f513112cba3fa6a76f6219261",
+   "words_size": 159257
   },
   {
    "id": 333,
    "name": "المصنف - ابن أبي شيبة - ت الشثري",
    "file": "333.byb",
-   "size": 8367786,
-   "sha256": "7c5820ec5524dcd5465dfd14459ca9bd700c277e1354e9fa6422fc74e7728625",
-   "pages": 46371
+   "size": 2310642,
+   "sha256": "caee25986ed02bab32761a6134909aa9faff19d2ef3af936d66b36867c5e098c",
+   "pages": 46371,
+   "bkz": "7c1421da3c3f4f774fb540cf3e915baccd5371eec21e0c9c4e0ca1ddee3195d2",
+   "bkz_size": 3021507,
+   "words": "3c25a0d291a6dabd0daba0429ddba40216dd2a14d7e9423115f37e19dcd8257f",
+   "words_size": 2248354
   },
   {
    "id": 499,
    "name": "روضة الطالبين وعمدة المفتين",
    "file": "499.byb",
-   "size": 3404476,
-   "sha256": "9caa72a79ebbf9a5a49d76c865e589b35777f315dea6a7337721937c9652b2ab",
-   "pages": 4941
+   "size": 1662742,
+   "sha256": "2cdc5b0ab47b3a7e73b9b46cd6978d910edf2a06d923b8d37a61126388000fc5",
+   "pages": 4941,
+   "bkz": "a16276a362f2b5b94c5dcb223120128fc051482e29ff85df63d9d98090fad44c",
+   "bkz_size": 2008839,
+   "words": "0ccfb14615622bebe5c07549179b217adfe093432bbc74380a1b1709f7dea656",
+   "words_size": 1086132
   },
   {
    "id": 569,
    "name": "مواهب الجليل في شرح مختصر خليل",
    "file": "569.byb",
-   "size": 3991518,
-   "sha256": "998432fdb8fc40eef9b9d04aa8a95de60d9a9c7337d65751e9e5e5cabb623fe6",
-   "pages": 3087
+   "size": 2155691,
+   "sha256": "b896c7c84b7bf914bb86910cd22ad0b8a319e9efcf23f4580dde0341b3fce82e",
+   "pages": 3087,
+   "bkz": "bc75ef024beb33957b6a635ec14614343de1b35895dc69ae14980ac9154f02ec",
+   "bkz_size": 2494538,
+   "words": "f9575624dd5a50b8139ee65e93414e25bb361594c64f7a8a64f5d059f9f435f2",
+   "words_size": 1157078
   },
   {
    "id": 587,
    "name": "المدونة",
    "file": "587.byb",
-   "size": 2466720,
-   "sha256": "2aaf1c3fcfb16746251eebff41d4398693392545403542a216c1010a0bdd51c5",
-   "pages": 2437
+   "size": 1212287,
+   "sha256": "b5435cb6c68a106b0174a627a63734c2a8cf35d8668da14d846c58c65e3c306c",
+   "pages": 2437,
+   "bkz": "2397bcb485d9514f72218504a488b30f2e204d1128352ce972a740b798b87879",
+   "bkz_size": 1391019,
+   "words": "9a0a63fc568e52e56450046e318edec118970fe084d9e8e14b870ad685d3ca66",
+   "words_size": 631704
   },
   {
    "id": 627,
    "name": "المنتقى - ابن الجارود - ت الحويني",
    "file": "627.byb",
-   "size": 374075,
-   "sha256": "1f0c3a079b242f279c8a7b9891488ccebfec608ec9fd44e87490eb3048f94b1d",
-   "pages": 1323
+   "size": 95318,
+   "sha256": "8d92d88a72b4961078cc645b3df0fb1399e65d5aa8fddf5328af680af0ec15cf",
+   "pages": 1323,
+   "bkz": "429ee7913a15a68b76deed0be6e2384cd5943bd269fab16ff82d1a267f7f0da2",
+   "bkz_size": 110222,
+   "words": "3d82584f67cc881fcf961b35de3f8fd001dd8d2b1cd17705399e58caf4fa00a4",
+   "words_size": 128307
   },
   {
    "id": 639,
    "name": "موسوعة التفسير المأثور",
    "file": "639.byb",
-   "size": 14109857,
-   "sha256": "b76e5697631f4e5dac192ed7ac3529eab67c5ffd929e78684140d34e48e8d77f",
-   "pages": 16717
+   "size": 6237830,
+   "sha256": "765b28bf982f56716ec039a0c033fb88eecd87628346685d34ba9c5f10073743",
+   "pages": 16717,
+   "bkz": "0b512e372d3839e4047d530707d779bdfa03d822dbef2dc899e94ba3c384613c",
+   "bkz_size": 7790520,
+   "words": "8f662ebcaa361ea467a9132a05e51a1b4b524e30ccd12a5feecd29e667a37f08",
+   "words_size": 3878041
   },
   {
    "id": 654,
    "name": "سنن أبي داود - ط دهلي مع عون المعبود",
    "file": "654.byb",
-   "size": 1662100,
-   "sha256": "40b2401bd566ef8b8059f9ed7f5a43ba5e9dd38ab1cee4f7a21d1256d9ab7742",
-   "pages": 7147
+   "size": 453150,
+   "sha256": "c13ae58bd9080c0f621ff78cd4c7f732c8b3d5aa63e61815c5e8f16f3ea3c3aa",
+   "pages": 7147,
+   "bkz": "9ba5e0b3d3590cfa5f387d4f031ad7cf2045dac6d2455c88812b7556f838323c",
+   "bkz_size": 553035,
+   "words": "499077925069cee669636ea6f3b6835ad34071824a08a361247a47451a7068dd",
+   "words_size": 470156
   },
   {
    "id": 657,
    "name": "صفة صلاة النبي صلى الله عليه وسلم - الألباني",
    "file": "657.byb",
-   "size": 125061,
-   "sha256": "558522e392c069851e9884a7350f23e80172f30c0fa592b24b1bfcd7e51df3ef",
-   "pages": 226
+   "size": 32080,
+   "sha256": "332e9dc224d30d11debbc1d734eee385057fd5df28abe5dc928f71e901663159",
+   "pages": 226,
+   "bkz": "6f4c555d214fae9a8b155b2599942997a25443aeaf2db32a243fc1414cff1b38",
+   "bkz_size": 34302,
+   "words": "588b7db4cee82298814f222c002ff23f594d13b42fe672ad831dd85cd78ca23f",
+   "words_size": 55421
   },
   {
    "id": 711,
    "name": "صحيح مسلم - ط التركية",
    "file": "711.byb",
-   "size": 2141527,
-   "sha256": "0323481e64eb6121e51bea2346497cf9d1a028e2be11e5e6159e18d520080d19",
-   "pages": 9037
+   "size": 616244,
+   "sha256": "ef9e78c7957641c35b993e91cd7114723de9f5a649d2c667ceeabc98833ec660",
+   "pages": 9037,
+   "bkz": "e6558b29823e3a95259764ea63e8dd69c3870b39f9b163f15418c8fc2fa69e24",
+   "bkz_size": 779265,
+   "words": "0e1bfd5aa6a343fba27a85da5455b100acc3be0f8bfad826c03c4f09eef24084",
+   "words_size": 564559
   },
   {
    "id": 767,
    "name": "المحلى بالآثار",
    "file": "767.byb",
-   "size": 4076159,
-   "sha256": "97999effed6eeb6148c2edf5bf3738d6f22aa3303324fd6d73cf54266d5956a8",
-   "pages": 5355
+   "size": 1919538,
+   "sha256": "8b00229af5921cd7a4ad78eb75f6e978efc9c13fc2485dba7b259d48c53eb5cd",
+   "pages": 5355,
+   "bkz": "6a9cb4028da39771796718080719a598876efa3016cdc1f0fb4f6356cefb3fbf",
+   "bkz_size": 2363121,
+   "words": "f47cbaf33e122a515400b5beeaf3a96049deb142fac20f4b5a4855e7138d8e81",
+   "words_size": 1163895
   },
   {
    "id": 829,
    "name": "سنن النسائي - ط المصرية",
    "file": "829.byb",
-   "size": 1676890,
-   "sha256": "bc97ccde6b38a904dd2bce3ae7b78ebf6dc41463c375ce8071388b1cd899c9be",
-   "pages": 8314
+   "size": 438513,
+   "sha256": "523056b6244d8d8c4176f467d7c4e9c201f2e52aff9bbdc44507dcf4dd65ebf3",
+   "pages": 8314,
+   "bkz": "3aef6b6c0dab63ea07e57aa8a3b5a66327942bd49bc537b4a2f1799f09b51a74",
+   "bkz_size": 532321,
+   "words": "4164d30bbea9bf90b8493e6ae16ce559ac15a596543548c6de17fd3240cbdeab",
+   "words_size": 439890
   },
   {
    "id": 1082,
    "name": "سبل السلام شرح بلوغ المرام - ت حلاق",
    "file": "1082.byb",
-   "size": 2482076,
-   "sha256": "0f3f855ff0ce96b9ce3131ee69f9632956de7c42055aab139143215498694883",
-   "pages": 2551
+   "size": 1154113,
+   "sha256": "72bf742b7ceca08b01b4c8709efa80c3c24dcf62c882dae1a1d08759a6abff42",
+   "pages": 2551,
+   "bkz": "05844bb84cc782a8a985b9f72f80b4690bed91f8040b63c3f17ce4cf35f033f9",
+   "bkz_size": 1452384,
+   "words": "dbee2578cf626b1078a20e1563fea3d4bb25cacbc56a81b594393ba052300b36",
+   "words_size": 745364
   },
   {
    "id": 1153,
    "name": "الشرح الكبير على المقنع - ط المنار",
    "file": "1153.byb",
-   "size": 5297339,
-   "sha256": "2f611648e5a74b10d54701c84ffa656b6a349e5f7f4ffd309fa39be71cd3ea12",
-   "pages": 7422
+   "size": 2243987,
+   "sha256": "2afebae04e59daf5df3452cc0ae6acf37e5919e451731623d3a976d86224cecf",
+   "pages": 7422,
+   "bkz": "f0256db3a8b5a88b18d58514916ac5e9ec6ad67c0368c653359e51ff36e291e7",
+   "bkz_size": 2520086,
+   "words": "56e4a2c76280761036bcf50a8c7f2d627d2192e085863de9212dad7910934d07",
+   "words_size": 1483955
   },
   {
    "id": 1218,
    "name": "نيل الأوطار شرح منتقى الأخبار - ت حلاق",
    "file": "1218.byb",
-   "size": 5699095,
-   "sha256": "f400ca754cc91c97877a7e7cced30239022aa6c5d1efc65ea756981d3a740d4d",
-   "pages": 7774
+   "size": 2808230,
+   "sha256": "fa2a48cd86b40e99906428d0da1e72b5c2173aa53702b5631e64e6c34c8e2b58",
+   "pages": 7774,
+   "bkz": "2520360d81986557b6b121c603554e4b59adbab5de04458fdb11ee53e8d58ad5",
+   "bkz_size": 3400077,
+   "words": "cecf108b6ceb93b4bacf75f6992618ad841f5f4c8217b4d3191a460408e943c9",
+   "words_size": 1693199
   },
   {
    "id": 1378,
    "name": "القراءة خلف الإمام للبيهقي",
    "file": "1378.byb",
-   "size": 219555,
-   "sha256": "0d5351c293cf2b6dfac9df08b88decf5b18ba346b6bb48469b3e0b1c12015652",
-   "pages": 471
+   "size": 66127,
+   "sha256": "32b3acc9ed95a35e706e9dcb3d55a84eebc478d4e0fabadf4c9a4ee2a31d1d55",
+   "pages": 471,
+   "bkz": "3ca855d4fc07be7b5f369de1e8a3cf0239aad18a98234fa51506dc1252d345a4",
+   "bkz_size": 78257,
+   "words": "bfbe514190ab2b4bdb5e8e309e869cc7feb5bd243f8b71badd40f65bc75578c1",
+   "words_size": 67995
   },
   {
    "id": 1442,
    "name": "معالم السنن (شرح سنن أبي داود)",
    "file": "1442.byb",
-   "size": 1176127,
-   "sha256": "a31f823a109592aab86e03f3dd721e2ad51276fb04c8eeef4436c4fd01c0f975",
-   "pages": 1377
+   "size": 449544,
+   "sha256": "3abb059f4fe19c2c95556744c49af96de45a4b78054d7e73b6a1a9f1df4e64ef",
+   "pages": 1377,
+   "bkz": "6a0e85f00860f95f30c6823084386f56de75fc003899daed47fb9c7fcc84d40f",
+   "bkz_size": 508087,
+   "words": "0d9e41825584a26360e790524d0602a8acb6abc8b9c88e78913e8a4291228fd9",
+   "words_size": 487991
   },
   {
    "id": 1456,
    "name": "مسند أبي داود الطيالسي",
    "file": "1456.byb",
-   "size": 827505,
-   "sha256": "8d611133f69ccbaf298c1074e0d3e81ca214010dfd3480cee9ea73e01983e575",
-   "pages": 3504
+   "size": 220940,
+   "sha256": "aabd78e22351fb6b2e3c59cb0ee68385e8c7f90c7102a953ca94fba3f48e5729",
+   "pages": 3504,
+   "bkz": "491f070032fbdd5b0dd82c20b6157dba7531e7849fc5e64ae77b3a858a3b6afa",
+   "bkz_size": 269616,
+   "words": "d655b4d002944876d40e04007b3cb1d10938313b4e2c1205555320548b4d3a07",
+   "words_size": 262249
   },
   {
    "id": 1503,
    "name": "تفسير ابن كثير - ط ابن الجوزي",
    "file": "1503.byb",
-   "size": 5298629,
-   "sha256": "8185cdbb41b0c955757825e421b90f50ce627e1ef6b56f0337e69db61b0979a2",
-   "pages": 4710
+   "size": 2557969,
+   "sha256": "366bee18c57ad68a5e6db86dd7535fb094ef5884566292c6211337d82c57add4",
+   "pages": 4710,
+   "bkz": "bfaf80d0a91f1b1d4998257ea433dcebaa9405dd405e0a9d82558ea9151a22b4",
+   "bkz_size": 3277042,
+   "words": "40fa33984668d1756d53ef9d4abf79c8ad1e1d700de902d036a0f50823411410",
+   "words_size": 1685949
   },
   {
    "id": 1655,
    "name": "الأم للشافعي - ط الفكر",
    "file": "1655.byb",
-   "size": 3069848,
-   "sha256": "98343b04cf7543532d4400f970c724e89ceb0f987ececfebaa92fe954b60d0da",
-   "pages": 2232
+   "size": 1629040,
+   "sha256": "8b876a3123e6bc4cc2856d81682d5246a34a36c3ed012c25832abad7bb2cca41",
+   "pages": 2232,
+   "bkz": "d35200aa42d8a23e49d1d53846ee801bf4952e7b6e8dd85097fe91289033f328",
+   "bkz_size": 1894725,
+   "words": "e289b650a2213b6867555bc8c26da9395ec4418160662218349fba4936bc3618",
+   "words_size": 890768
   },
   {
    "id": 1673,
    "name": "فتح الباري بشرح البخاري - ط السلفية",
    "file": "1673.byb",
-   "size": 10277970,
-   "sha256": "a19f03031415516d8ae554c111dabdee22d161d6f60b87ae3ff7a01e319abee6",
-   "pages": 7508
+   "size": 5534096,
+   "sha256": "1e2bd446eab6c81beff99770ac2dfff9fe1d03bbca38f4819a5fff48b455a8eb",
+   "pages": 7508,
+   "bkz": "8baec965beae789be04b38b1b952cb184a327815be45ccbf4414d97efb3a0ef4",
+   "bkz_size": 6702110,
+   "words": "815bb5c8f5edc14619973a50c76f36de47edbc5a7e7a64f7b2440679f8cc5725",
+   "words_size": 2716746
   },
   {
    "id": 1679,
    "name": "الروض المربع شرح زاد المستقنع - ط المؤيد والرسالة",
    "file": "1679.byb",
-   "size": 674043,
-   "sha256": "d8519c7a000b4b896c30b1733fbcdc6a43b06504ae10cbb7d48b3c84b5a63781",
-   "pages": 734
+   "size": 259555,
+   "sha256": "6e83935f45c9bf9de18a97ccbbd394adeaa39278778a6bd1b485e1bdd7ab91fd",
+   "pages": 734,
+   "bkz": "7cc9b4b2ca3191b56c3fcfc7df4e0d356aae0d1af74377a20ad99bc9a4b88f43",
+   "bkz_size": 283992,
+   "words": "4fad84540a5c837359d16f5a48e7b1f746e43f554004322eed6ccf962735e356",
+   "words_size": 297203
   },
   {
    "id": 1681,
    "name": "صحيح البخاري - ط السلطانية",
    "file": "1681.byb",
-   "size": 2860084,
-   "sha256": "3cd9b77a2c13ad480d2e2a6a2e7b284c9e74131b00d0c71747172665c877ab88",
-   "pages": 11208
+   "size": 785401,
+   "sha256": "00bb95b5d5a0cc5aaae315376f492bedf22af3cb25d8f64bbecb4d8b853a1041",
+   "pages": 11208,
+   "bkz": "21f41e46c364227467e507dfab2340d4f9f9a22f0bc15ac15cee795819f4f69b",
+   "bkz_size": 1004188,
+   "words": "4255001ea6d3e473d96e23240046e80a1fe33e37fcb965a441e5e4a3ac7f2f91",
+   "words_size": 742444
   },
   {
    "id": 1711,
    "name": "شرح النووي على مسلم",
    "file": "1711.byb",
-   "size": 2732257,
-   "sha256": "22d822f679975ea704ab9f1348554ca7d14346a22dbdbada47c7be151084a873",
-   "pages": 4086
+   "size": 1177858,
+   "sha256": "b07d2a5c9549f023a88e7550127f4fa99af97997fb24d521726f49a1b1badc76",
+   "pages": 4086,
+   "bkz": "9f5d1323368255a10235a123eff0e281696e06e8c8ffe929e3e03628b47078a6",
+   "bkz_size": 1383695,
+   "words": "3abe987ef115bb7443a36fd85a24b43c091008f90e68da246b56810d0dbde734",
+   "words_size": 987353
   },
   {
    "id": 1717,
    "name": "الذخيرة للقرافي",
    "file": "1717.byb",
-   "size": 4090669,
-   "sha256": "fd8ab5ca4887d5def0e13bf886164ebcecf8d66051ef65c1087bd59eab8ab4c6",
-   "pages": 5319
+   "size": 1968237,
+   "sha256": "a3baa27f220e46ceb374cd2bbf6e906e9345932d489d5586485d46d798226dd9",
+   "pages": 5319,
+   "bkz": "81f46d2f88428527cdfbc2ce783f56125f71915dd6a60b175e28538b8de690a0",
+   "bkz_size": 2345642,
+   "words": "fa751c71705f78100edfde80a5d99eaad26704343db31125edd98b44666fa047",
+   "words_size": 1305381
   },
   {
    "id": 1722,
    "name": "الاستذكار",
    "file": "1722.byb",
-   "size": 3067514,
-   "sha256": "b82a57e8cf6701bf71f99c90eeeb880df28c72b9b31bbbeace09ecde3d199ab2",
-   "pages": 4158
+   "size": 1486238,
+   "sha256": "20f37a84276dd52180910906663329b7768c9b030516f8bf66f4d1cea63f7a59",
+   "pages": 4158,
+   "bkz": "4b3c3253e38d73b8a27582cec092ca62c3c955cdd567acc648120d8465a58a68",
+   "bkz_size": 1785942,
+   "words": "2cb059b70e838bcd1f13b5d3b41fb77d56ed84bbcd06c0d4dc76d1ad7dd255bc",
+   "words_size": 962162
   },
   {
    "id": 2186,
    "name": "المجموع شرح المهذب - ط المنيرية",
    "file": "2186.byb",
-   "size": 3932622,
-   "sha256": "7114eff6cd9e03ab3390df58770d18d5d607d32e61ce5586158049f317d8ddfa",
-   "pages": 4869
+   "size": 1951114,
+   "sha256": "4325c911311434110799787da21f033b7f86ddb3fe5b67f8039d627a48c7fa68",
+   "pages": 4869,
+   "bkz": "1f7c2522169e2f9f7b2eb947d95b6d678e30aaa51f72547255d36fea2cbb4aab",
+   "bkz_size": 2400518,
+   "words": "a1eea1cc199cca5b6fd798282273bdec7bcc1be5bcc23c6a80aa3ad9314f46b8",
+   "words_size": 1208774
   },
   {
    "id": 2919,
    "name": "اختلاف الفقهاء = اختلاف العلماء للمروزي",
    "file": "2919.byb",
-   "size": 224699,
-   "sha256": "1e720669897acc36a3a63a254dfb1f9224b815613e8305644d778019ffae6f5a",
-   "pages": 488
+   "size": 61362,
+   "sha256": "759f6147bd114a0a2c91c2b1aba3ef5076511614ba1846b5d1337c4bef9be77c",
+   "pages": 488,
+   "bkz": "63959472b320633f19085b496d82a82611a2c2347d42d40ce203b94f4a52293e",
+   "bkz_size": 68964,
+   "words": "d9aaccdcb7d690f7b9e97291963123195507770f6c09c21c3b92e3c6ff22a627",
+   "words_size": 77235
   },
   {
    "id": 3125,
    "name": "مسائل الإمام أحمد وإسحاق بن راهويه",
    "file": "3125.byb",
-   "size": 2755324,
-   "sha256": "4fec0268e171af8b19ec5a717f3c696c88a4ccd4b03b54cb82ab59168f1257da",
-   "pages": 4239
+   "size": 1086308,
+   "sha256": "5aa2b8e8624264d9d3a1e7eb7b7c00090128abd88e54c225a358ebaf3a5f3c82",
+   "pages": 4239,
+   "bkz": "4d0877b00daac1c4a49d044bbd78494fbfcb92660a04a5f512a556b1481e8412",
+   "bkz_size": 1227495,
+   "words": "14ea034d656160ee4c1a578e9acc5794441c533e6fb7c6cfa634408be042e378",
+   "words_size": 805620
   },
   {
    "id": 4482,
    "name": "فتاوى الشيخ ابن جبرين",
    "file": "4482.byb",
-   "size": 1262419,
-   "sha256": "3b91af59869663ca9f7ddcf3b1c4f3fcf42141b47e09ec08050e576da0a9e83b",
-   "pages": 1746
+   "size": 497443,
+   "sha256": "07c89766e2844fab196d9cef62122b03eacb040589326b5ee4bc64e367dddc6c",
+   "pages": 1746,
+   "bkz": "b11c24866b0f76bbe25fd269913aad09f198e4dacc617c67f38fe067fb9390d7",
+   "bkz_size": 564958,
+   "words": "b3f32b703ace675ea93928ad20b5648e7cec9aa462faa6ae2798228bada3b99f",
+   "words_size": 553803
   },
   {
    "id": 5423,
    "name": "المبسوط للسرخسي",
    "file": "5423.byb",
-   "size": 5982130,
-   "sha256": "ce1f894cbd3ab1c984e33ceb964d26481bff0a3f7fddee5353ae90ae56f59da9",
-   "pages": 6278
+   "size": 3297780,
+   "sha256": "b7ec3bc67723d058c8ab5650510a96ec8128c600a9648830d38e6856dd6b20cf",
+   "pages": 6278,
+   "bkz": "179e4aa7bab4f6ebab5f32378b530f750b1cead6d85e63cee1cd6ed714620dc3",
+   "bkz_size": 3957548,
+   "words": "1128fc17b08170dca1bd8d06b33e474be8ae69d5dfb22fcd8965d78acc1fd335",
+   "words_size": 1566634
   },
   {
    "id": 5756,
    "name": "عمدة القاري شرح صحيح البخاري",
    "file": "5756.byb",
-   "size": 12277295,
-   "sha256": "6a04005d0f7c5149a5fd252a0212380be9aaa91844f57186eb49d442cc5a4120",
-   "pages": 7603
+   "size": 6489844,
+   "sha256": "3543a5d67110eee2e5f9cf312581b0b7ce7d5cfd0e49ae8840a115b38e7c394a",
+   "pages": 7603,
+   "bkz": "5341ff4b005de529cff7361677e09adc4efe1316ecb0f1f66762aab933f01ae3",
+   "bkz_size": 8335196,
+   "words": "2e7472c567866ccfa8faf348c4549a1667f61d65c0e1bd7a917ffb738244ea56",
+   "words_size": 3073575
   },
   {
    "id": 5760,
    "name": "عون المعبود وحاشية ابن القيم",
    "file": "5760.byb",
-   "size": 4214101,
-   "sha256": "ea7c1413add2df372aa247d908f55801a086c9c3d23b86b32c242bb300f93f8e",
-   "pages": 4665
+   "size": 2012367,
+   "sha256": "61a5830daec58e5f8f2134903b11fb5b85c3e601b43cc039509b3ef37dba05be",
+   "pages": 4665,
+   "bkz": "b9e1e62c7f89448ffa4ce843599df8fd0632bb4d6b6a7f80e1ca8abccb8753eb",
+   "bkz_size": 2399151,
+   "words": "928c40b3313055bd0809648a16255d2baf714a78350ce9d4cea2693e035a0522",
+   "words_size": 1371469
   },
   {
    "id": 6105,
    "name": "مسائل الإمام أحمد رواية ابنه عبد الله",
    "file": "6105.byb",
-   "size": 336368,
-   "sha256": "02512eaf16ec62825dd479319e1900a0fa0ef00b6bcc63c0956d69856a4a0309",
-   "pages": 453
+   "size": 110150,
+   "sha256": "fd381a2780a8d319f6d8939a12eda63c29fc399042e011caf77cd70397662659",
+   "pages": 453,
+   "bkz": "cf1f7de7fde0cfdb21eeb0e68fa74b1ec701cdb9f7abddd90a34298344f41bb4",
+   "bkz_size": 122966,
+   "words": "6b9994c13cd04b2c66034a0e194fc8bee319df35304dc2eb6698ce7801f225ba",
+   "words_size": 123368
   },
   {
    "id": 6157,
    "name": "الحاوي الكبير",
    "file": "6157.byb",
-   "size": 7437282,
-   "sha256": "7435f6b023e5444013fac591db6f6d0ddf3b054943259f35d3905bd77d14b78c",
-   "pages": 8408
+   "size": 3974801,
+   "sha256": "7ccf03743975eef37c73b0ace83c1d58252b278ec15de4519fa4760160926846",
+   "pages": 8408,
+   "bkz": "032b7b042e18efb184a8150cfe56eee2d0cc3b90cd22bae11b6b0cea48d6fc25",
+   "bkz_size": 4593382,
+   "words": "c57a419d8b0215caa096eead29997e8f01d119ce9b75cb5f0d52ba78e8a00ed3",
+   "words_size": 2018266
   },
   {
    "id": 6161,
    "name": "الحجة على أهل المدينة",
    "file": "6161.byb",
-   "size": 563965,
-   "sha256": "d5bd1772f9a0670efc6c010a1491317c45e6d625a89a55bc3a1b93435beefb43",
-   "pages": 1841
+   "size": 177329,
+   "sha256": "d63afe32cbcd0df6b9d6b6ddcfb6470f6752bae94afa5268c0b1d67c2fa47a0d",
+   "pages": 1841,
+   "bkz": "5164b0c90d2061d9540bbe0677a93b1221ad85f0732c4b3b00e4e8cb6f589126",
+   "bkz_size": 219568,
+   "words": "a5ebd43b04b651d10d4486fe51b037e96dd72ddf81c79cc0659d031046db17f5",
+   "words_size": 174837
   },
   {
    "id": 6222,
    "name": "اختلاف العلماء للطحاوي - اختصار الجصاص",
    "file": "6222.byb",
-   "size": 1353337,
-   "sha256": "c7f5388fbc5d055c840ae9e05f02856b37a0322e7f2f8a2ccfcaf39ad9983299",
-   "pages": 2094
+   "size": 507036,
+   "sha256": "587fc53a701ce7a5825aad1de94be72d61b5a650a2a2bfdb299715538b0c8952",
+   "pages": 2094,
+   "bkz": "eae105c731ff8fa60e9ed030fa8191c123b5bec8ffc1ef87ab57e7626786d74d",
+   "bkz_size": 625445,
+   "words": "523492aa2d440bf8bf2acaa15c51a4d345d613cee4e43fa942f13367f070ef9c",
+   "words_size": 423537
   },
   {
    "id": 6910,
    "name": "المغني لابن قدامة - ت التركي",
    "file": "6910.byb",
-   "size": 7087818,
-   "sha256": "42ea1a384b89c421da6e496fd142a770630387cca6d7246c6ae9f7de78da661c",
-   "pages": 7955
+   "size": 3424526,
+   "sha256": "ca62f8860c7feb723222e4fef6bac8676b9431e2d022fe1e407265a260907694",
+   "pages": 7955,
+   "bkz": "413e5d8c3785f1ca4c3b53d340615bbebb063ef83ebd1fb12eb4bba5dd946eab",
+   "bkz_size": 4305275,
+   "words": "e7d8f822ef79558dde9aaf606b028ef1a5ea0c41748f935deeea99175feb7c83",
+   "words_size": 1754818
   },
   {
    "id": 7289,
    "name": "مجموع الفتاوى",
    "file": "7289.byb",
-   "size": 10175018,
-   "sha256": "9f01641e7cbaf8b4a705f6543da5ed45fa287f8d2966f543b7f647aee0a5fc7d",
-   "pages": 16874
+   "size": 4552545,
+   "sha256": "ce210983df58cbdd690c0421b2c4ee7b33c345f76b34cb9e0c14ef3a33a10eb6",
+   "pages": 16874,
+   "bkz": "0bf7fc3434bd29566be0652627dc27146fe18bac796a847e51cc5dc634c7ccde",
+   "bkz_size": 5738229,
+   "words": "a2fb5eee405a0057a118ba3e1758fb340cc10648256ca48a27970607fdf29986",
+   "words_size": 2699810
   },
   {
    "id": 7342,
    "name": "السيل الجرار المتدفق على حدائق الأزهار",
    "file": "7342.byb",
-   "size": 1183904,
-   "sha256": "6ff092cbb9865dfbdc70f58e66a19580c796fd4f6ddcc9ab1a2d7fe627467194",
-   "pages": 1078
+   "size": 518775,
+   "sha256": "41f4ace9040d457631a7d0c443e3dbdeedb57860db301a66ccbd0d5219e413f5",
+   "pages": 1078,
+   "bkz": "74acc973df6c64e2d782076304ce153ce409055584dc5c004c05c3bb1fbe5f07",
+   "bkz_size": 604051,
+   "words": "f48a0c8242ff3193ce0b90db29e9819047220b6ec16e9f3d60ac6dc815a5d016",
+   "words_size": 483480
   },
   {
    "id": 7367,
    "name": "الكافي في فقه أهل المدينة",
    "file": "7367.byb",
-   "size": 739677,
-   "sha256": "76648f6c0a8498552a58d92dd2da604bfb84a7928dd0fa569c3aaa71327fd8f6",
-   "pages": 1219
+   "size": 287264,
+   "sha256": "bd8ffa0b1027bee40d49418f84eb71e7b83aab42ad0ed6bcf58be0a0268004f7",
+   "pages": 1219,
+   "bkz": "6cee594fa4c470c2d66c39561fcc596278d3dc81bb66137c12f36410d5596b42",
+   "bkz_size": 318727,
+   "words": "0a8e8b307180ce277414bce8cd4cde01ed4819d43c1c008c1180564576412de7",
+   "words_size": 293205
   },
   {
    "id": 7460,
    "name": "المحرر في الفقه على مذهب أحمد - ومعه النكت والفوائد السنية",
    "file": "7460.byb",
-   "size": 812577,
-   "sha256": "55faa0f3c93841a4e559d2db7fdccad779a753adbab9f30912ff8e216b1b9e22",
-   "pages": 1085
+   "size": 325757,
+   "sha256": "4fb0ed5352046fe6f3d7912a8d1c00112f91a04055c21393bdf83ff3bca388c7",
+   "pages": 1085,
+   "bkz": "48d8356adcaa09e176f75d1d8a029164ebf1f715d0738fc1b25c7bdbef51f046",
+   "bkz_size": 360313,
+   "words": "0b05141aae3a1b5cb661667b1436184272845cc9152d4c7cecb5c58b756927d2",
+   "words_size": 337433
   },
   {
    "id": 7723,
    "name": "شرح عمدة الأحكام لابن جبرين",
    "file": "7723.byb",
-   "size": 1092388,
-   "sha256": "efc68a60cfa3c0a29a430ef8c323f4973f9f1e5efdc965f0e57b9eecf8e55f2e",
-   "pages": 1083
+   "size": 436138,
+   "sha256": "b001ff2f1859a3d00a2e1d44ae4265774e5ade693025b1ee392f5ef1f49e9531",
+   "pages": 1083,
+   "bkz": "9433d2733658e08374b439db568798d367de15e02da6969a2051d980b09cd670",
+   "bkz_size": 474175,
+   "words": "ecd1fd6c3d0c25ba7d8e3b4bde1345c76853232120996e2ba88920394bd289ac",
+   "words_size": 441116
   },
   {
    "id": 7725,
    "name": "شرح أخصر المختصرات لابن جبرين",
    "file": "7725.byb",
-   "size": 1578098,
-   "sha256": "d2969cf0c3c5745132c2ca3785708753342da03bdb37a4c84d0b6664d972318d",
-   "pages": 2153
+   "size": 635704,
+   "sha256": "414e7bd37aa2fa75b0c19c22354fc76c91da6834da96f2be4603044af125645e",
+   "pages": 2153,
+   "bkz": "386c065f4f5777bfbe78792608c641d9a43107b262179275d14fad66db3406aa",
+   "bkz_size": 700703,
+   "words": "a53ae46a1cf00eda94a85cbbaf2a467b701268eff3fd931e275f29aac3f51c0d",
+   "words_size": 582762
   },
   {
    "id": 7798,
    "name": "تفسير الطبري جامع البيان - ت التركي",
    "file": "7798.byb",
-   "size": 11546633,
-   "sha256": "fbcf9a70e27c61e72b50e939cdd67a7ec04348b3f3caca2a8dfee122cfe09db4",
-   "pages": 16700
+   "size": 4835189,
+   "sha256": "aba9e2947b59d026a65092c31418bcdb9188d1be059030592039da42504e081f",
+   "pages": 16700,
+   "bkz": "42be36ce8cb460c60175c1c1817e7431bfaae5cf8bb0a6140fb89c8d42d66514",
+   "bkz_size": 6447652,
+   "words": "cca13111d0566c475ba6dd4f8f8ffb5971ad4beb42b77ef33c39619df8fcc6c9",
+   "words_size": 2723841
   },
   {
    "id": 7891,
    "name": "شرح السنة للبغوي",
    "file": "7891.byb",
-   "size": 2726801,
-   "sha256": "d669953eaa2cf0028af076d3e239a0aae02f13697a39004aab32149a48263d46",
-   "pages": 6133
+   "size": 1089495,
+   "sha256": "bf6e1d8ba7d0acf81f5f56b43c2aca1b42584ea020377c519cab48877944b4ec",
+   "pages": 6133,
+   "bkz": "b6e23a629bdd02879ef19bc166e55e302b1a55437d533d05e54e1ac7f1c46efd",
+   "bkz_size": 1350853,
+   "words": "8efe66062ac4ba16041867d161851704f71b6572e13841db827f0bb127fd2a5e",
+   "words_size": 916361
   },
   {
    "id": 7895,
    "name": "سنن الترمذي - ت بشار",
    "file": "7895.byb",
-   "size": 1705091,
-   "sha256": "142fb141bb1f8c2bb2b9e830939652a75d17cb1555a9334231d970a628d0a752",
-   "pages": 6650
+   "size": 449850,
+   "sha256": "d298b69cd4a75189f9df50b820bd3e779d328a27f38c8a8d883dd97dec4e108c",
+   "pages": 6650,
+   "bkz": "3a2855972d2dd99b6d8b1de2f451d7b166bce84bb779276b9d436e2b7719c5e2",
+   "bkz_size": 569152,
+   "words": "c9ed91d2d19f52739574dd304ec4a2982a2446b2b42605a9b6e99e9f85d7e840",
+   "words_size": 431227
   },
   {
    "id": 8183,
    "name": "بدائع الصنائع في ترتيب الشرائع",
    "file": "8183.byb",
-   "size": 3519730,
-   "sha256": "ed1ca55e7a17e3bd714ea9caa1b27e466abe87fbe3c10d0cbaff492aa8557f8b",
-   "pages": 2127
+   "size": 2010675,
+   "sha256": "b43ac5557bc2f66eae0e8db750a4fbd6fa54e322b2aa43c2cc00f436583a740d",
+   "pages": 2127,
+   "bkz": "663674b373682fed19d6efa03ae0d420ca186726db215bff029ab9209430f7fb",
+   "bkz_size": 2335387,
+   "words": "d29bda9a78c2436449c3f36a074d5fe58416035f528b4b74341e7df66d0197eb",
+   "words_size": 951530
   },
   {
    "id": 8218,
    "name": "القراءة خلف الإمام للبخاري",
    "file": "8218.byb",
-   "size": 77609,
-   "sha256": "86fcb7dfbd3707bd0f1c41d01c8fd50fbc2a416e35b8f3fee2ccaac62822d56b",
-   "pages": 205
+   "size": 17418,
+   "sha256": "580e61bab12530fc80695f144b7de96ad46f7005a835cdc89fef99afc67209ea",
+   "pages": 205,
+   "bkz": "8494f53a9335b635e845caa16caafb4d8fa35822bdd3a5124e59cdc74f2d2c88",
+   "bkz_size": 19194,
+   "words": "eeaecae9e6e61547d2862b20970b56b2aa8a1303cb14a71391dcae6e2535ff87",
+   "words_size": 24353
   },
   {
    "id": 8476,
    "name": "فتاوى ورسائل سماحة الشيخ محمد بن إبراهيم بن عبد اللطيف آل الشيخ",
    "file": "8476.byb",
-   "size": 2889840,
-   "sha256": "a22f8aab9326eae9cafb1da5f866817a9193baf9b4b49e8100d10890f017ebff",
-   "pages": 3815
+   "size": 1224044,
+   "sha256": "0e2ccffd25907b390072d08eea17507efbdba3765c839106e49c1383dc955392",
+   "pages": 3815,
+   "bkz": "dc8d54cd40fccca4341ce346eb39f0428567fecafc4b10f27ace2c81ad115812",
+   "bkz_size": 1467940,
+   "words": "558b74ed8dec3e5b36d09eab47aad921c93c58df7befdd74f1c04b5daec779f2",
+   "words_size": 1132648
   },
   {
    "id": 8612,
    "name": "مجموع فتاوى فضيلة الشيخ صالح بن فوزان",
    "file": "8612.byb",
-   "size": 561084,
-   "sha256": "13faa33c6188d72fa57435d8101a1e2a7363cc0634bc0e1b889941b5b4f84d40",
-   "pages": 695
+   "size": 200430,
+   "sha256": "90e31c55b043eee206c45d21b74d4a378aee2d8df5d5c858ff1ad3d4e367ad96",
+   "pages": 695,
+   "bkz": "94e2a526b4eecd710a30d599efb1a62bd85d5a001f8a03ff61ad7c26befb3bb3",
+   "bkz_size": 219501,
+   "words": "05b98f8fb5cd62309d61140bf9553c826e6d253bf50ac6ac9e8085c91b042164",
+   "words_size": 237492
   },
   {
    "id": 9875,
    "name": "أصل صفة صلاة النبي صلى الله عليه وسلم",
    "file": "9875.byb",
-   "size": 773003,
-   "sha256": "ca91acee26ced4c1dac6fc1f85bb92c55f5c08d9d410d5a950fd875f01bba26c",
-   "pages": 1078
+   "size": 308380,
+   "sha256": "c80822a9c4ab9519be12d3049ab8b7d36b7da92e260d4099f07f8fc85372c364",
+   "pages": 1078,
+   "bkz": "4186c81fb883b596d0350911b1dcf068ee501888a12f825303ba5f33285b7c13",
+   "bkz_size": 383458,
+   "words": "0da2b0f015a533fb172dcb9b13a46c57f5e2d85ef29e8deb6b6f45df3ce7a1fa",
+   "words_size": 273283
   },
   {
    "id": 10649,
    "name": "الشرح الممتع على زاد المستقنع",
    "file": "10649.byb",
-   "size": 4489559,
-   "sha256": "72d787727f4a321d2b89c8f0133e2e0a4a7d8cac996f22be882ed6d8910abe9f",
-   "pages": 6753
+   "size": 2062847,
+   "sha256": "79f21e7c5f49b5c9472fd2fe296ddcf5bb1156500db47269f02ea09a94b52247",
+   "pages": 6753,
+   "bkz": "4a8af02f1aa27398949d0abce7e361a04b31249009e5aede82bea988396d2181",
+   "bkz_size": 2356517,
+   "words": "3cc44b898f7794a9c4279a7d0970c3e6652483cf552bb4449b8a5d2c065695a0",
+   "words_size": 1302863
   },
   {
    "id": 11036,
    "name": "طرح التثريب في شرح التقريب",
    "file": "11036.byb",
-   "size": 2168236,
-   "sha256": "e53c514ee9c9e1c21e91e5859b4a141303ef5f6a6db22fc16a2da8281e230c4a",
-   "pages": 2068
+   "size": 1017331,
+   "sha256": "9c8b8e69d27c7ec3778808b029e79cfeb52d8681a091f5b40f1fa5a34232b68c",
+   "pages": 2068,
+   "bkz": "d4319c30e1aa5a93c2290a89f79eb2c46daf1828c1fbff22c730770b4f71eff9",
+   "bkz_size": 1144107,
+   "words": "e635f417e52f9555f95cbede2dd6cb3bd72f281ed97b3a630de096d024e9f4eb",
+   "words_size": 714148
   },
   {
    "id": 11122,
    "name": "تمام المنة في التعليق على فقه السنة",
    "file": "11122.byb",
-   "size": 364254,
-   "sha256": "61270527ac6745c22d4f660fdadcb6420d2d4d45d490de36458e1ef34871325a",
-   "pages": 464
+   "size": 126652,
+   "sha256": "f027bffcf504215e5d1abbb0584ea2639856dfad539483ec5811ca0fcb9c429a",
+   "pages": 464,
+   "bkz": "09fac642a598093b57273e199fe22ba93fa7dbdaa216b08751f4d56be5c40641",
+   "bkz_size": 142836,
+   "words": "9e4434b4fcadb68f50c540401a944204807613e3782f4fd3ddb7a8a9f97af15b",
+   "words_size": 151254
   },
   {
    "id": 11444,
    "name": "مغني المحتاج إلى معرفة معاني ألفاظ المنهاج",
    "file": "11444.byb",
-   "size": 3838846,
-   "sha256": "89ed35a236b0361a0a9b3b4762f42a976ee6b4960a00be11a3c74b2ec5b03051",
-   "pages": 3252
+   "size": 2025103,
+   "sha256": "ddce997f1c3464ab39316b806f693a4cdadf3aaecc7c40afdf2a42c43aa1cb0f",
+   "pages": 3252,
+   "bkz": "5121e0db770d96af7e750958cc649269128911410d98593bd56b9fdd19e7d20d",
+   "bkz_size": 2384117,
+   "words": "be0596e20762c4774ae2ef66ef06da92fb5b21b7be54f6872675386ab2e31de4",
+   "words_size": 1209206
   },
   {
    "id": 11811,
    "name": "الملخص الفقهي",
    "file": "11811.byb",
-   "size": 689947,
-   "sha256": "4bd4e85f369c81b2889f73975ff2ed4d831868df1638a4ef1f6b7e0fd1b57486",
-   "pages": 1076
+   "size": 247460,
+   "sha256": "35e9f73a1e88145c9d57d63e23fad185ff29e08156267b526fad89acb980ff17",
+   "pages": 1076,
+   "bkz": "f376b8e5ba49178d6bebb74f75704f42d624233b9b9a3c9c4925cbf9068900f1",
+   "bkz_size": 273135,
+   "words": "1e8f17abc691a45111956499f3266e017e9c22d445148fc4061c325a77cccf52",
+   "words_size": 309011
   },
   {
    "id": 12052,
    "name": "الفروع وتصحيح الفروع",
    "file": "12052.byb",
-   "size": 3163341,
-   "sha256": "1b79508969a4922cd896976fedbc443298f68f4844cd3f9277fef22508cd2e03",
-   "pages": 5540
+   "size": 1417214,
+   "sha256": "789588a5a7cfbfa4106b89cd301ccf713b42c352b3aceb43b73b54fdc6649835",
+   "pages": 5540,
+   "bkz": "15249607303fa4cdd20aae74d1f305c0bff168880d93592b5e5e5c1787886617",
+   "bkz_size": 1733587,
+   "words": "aa3428e77a156789d0de16f592914d8544018a1626a3debe854728e60e95d028",
+   "words_size": 1012933
   },
   {
    "id": 12099,
    "name": "منهج السالكين وتوضيح الفقة في الدين",
    "file": "12099.byb",
-   "size": 246261,
-   "sha256": "535c84818477343d4b27576558248c328553c159ad5fc8648bd2d720faf0a73e",
-   "pages": 330
+   "size": 75408,
+   "sha256": "34e3f108a5dfa45bd0147f81d5425ed9814c31c53b420556ebdab86d1943ece2",
+   "pages": 330,
+   "bkz": "fe8ab098bcf8077d68a2dd7cb2200ccf2c34e8697d5bbbbb6d1f0e273e8a2c30",
+   "bkz_size": 80560,
+   "words": "bd48b5426a31ab15a1343f430516be75bba27bf04e1e9ac0c8c079ee029eede8",
+   "words_size": 111085
   },
   {
    "id": 12216,
    "name": "حاشية الروض المربع لابن قاسم",
    "file": "12216.byb",
-   "size": 3095496,
-   "sha256": "8918279c0f7c4ec2192d80f0a3cbe6eb39b45019251a5441806cca82f8a413e8",
-   "pages": 4103
+   "size": 1378529,
+   "sha256": "58909874cc24b71e6c3cc5784c2fcb265d5e2a14cf3401972138deac7a8ce179",
+   "pages": 4103,
+   "bkz": "6a4be2c91d947a68d1bb5d494caeb64c1e6799e008b3e4a9d4212c09a79bcd33",
+   "bkz_size": 1573461,
+   "words": "fc626afc085dd7ceec483c80a234c894e2b2cb6c7fd5e5bda9df4fced1bef6e9",
+   "words_size": 1072064
   },
   {
    "id": 12227,
    "name": "البحر الرائق شرح كنز الدقائق ومنحة الخالق وتكملة الطوري",
    "file": "12227.byb",
-   "size": 5529446,
-   "sha256": "e6e9eb964a9ace1065021594fa05b853a237526a4129fe4a64d1c8e661e14ee0",
-   "pages": 3122
+   "size": 3228913,
+   "sha256": "1c6f8890f167e554db04f8f84527905acfc7761721c23136a0b27e45fdcb2ed7",
+   "pages": 3122,
+   "bkz": "a6be957f08b1adee8831369bdffba49d967018d3e376ce380ee5699d3ac23892",
+   "bkz_size": 3737730,
+   "words": "be8e5ac1bcd287d7d7e954a006a7e4cf6250ba6b61b3ee58be8844652e9e1bc7",
+   "words_size": 1498974
   },
   {
    "id": 12293,
    "name": "مجموع فتاوى ورسائل العثيمين",
    "file": "12293.byb",
-   "size": 7334759,
-   "sha256": "a5cfff3635340ed613ae1d248a69869c2fed410c7719dcdac52a203d51310d24",
-   "pages": 10899
+   "size": 2804303,
+   "sha256": "3988b61f6229e5daf182efbbe0f111cbc6277bd7c17d4e5404b2899da894ee37",
+   "pages": 10899,
+   "bkz": "3aa41066242bec391e3b35340b0f05e48f8d748dbef86c95870e19b0a4a6edfe",
+   "bkz_size": 3315690,
+   "words": "a67be6ac726fb492c644550d8202bcad211ce9b337ce96e827b73886f6f30ab0",
+   "words_size": 1882975
   },
   {
    "id": 13604,
    "name": "توضيح الأحكام من بلوغ المرام",
    "file": "13604.byb",
-   "size": 2611418,
-   "sha256": "8caca87334209e0a058e2b7ac4062a69ee52adfcd8270d35107086db3c4aa720",
-   "pages": 4050
+   "size": 1111701,
+   "sha256": "b0d3ddfbde903dd7e834d1f0841ca789cfd95837ef6e14a1ca1dbd02e9a1c1a7",
+   "pages": 4050,
+   "bkz": "b4ec4f9748be42c8dc2d46ae2df7db3484dccc0e94f6dbb45f0b4432da794565",
+   "bkz_size": 1336600,
+   "words": "bf36ea8d5952195671737af649d32889d8c9141b9233f8077dd15810b842eb8a",
+   "words_size": 964818
   },
   {
    "id": 14285,
    "name": "الأصل لمحمد بن الحسن - ت بوينوكالن",
    "file": "14285.byb",
-   "size": 4188503,
-   "sha256": "e955d13addd7abd665188d0485ff5ef1b4806292b48dd7803bc48adeb39de70d",
-   "pages": 6738
+   "size": 2125090,
+   "sha256": "6907cf24a1459e6b5ccff4913056dda2f389a8d7ce8a1da9a4b3c018e126e3fd",
+   "pages": 6738,
+   "bkz": "5457ef77195dcab208c22c0b9e81f8632c17038da921f9e147fcbc394c8793ea",
+   "bkz_size": 2538372,
+   "words": "1f791ed370708d1e0ef7f433306c32abbd0ec1b6cc3261d203e7ac643cfed55b",
+   "words_size": 1112399
   },
   {
    "id": 14566,
    "name": "مسائل الإمام ابن باز",
    "file": "14566.byb",
-   "size": 179125,
-   "sha256": "fc07074f9a6d29978b373208be2049c893cf64069d19299784b7d6f645f38a47",
-   "pages": 224
+   "size": 50863,
+   "sha256": "bc154c16ea378bf00e5e9ebe51f81d81fb22d0e99472a3a3210bbd99d345e2f8",
+   "pages": 224,
+   "bkz": "f81824ec5a097d379a00c6e34bfe83a19be51d32c00797ab8611d795ce81dc13",
+   "bkz_size": 52703,
+   "words": "9d356b07ccdf71cc5f95af264a541d09d9d0ec198b942078f2c5fef744287dd3",
+   "words_size": 80813
   },
   {
    "id": 19228,
    "name": "الإنصاف في معرفة الراجح من الخلاف - ت التركي",
    "file": "19228.byb",
-   "size": 4594745,
-   "sha256": "495ab5acccf2d8e03769ad2617d5fb24d16b061f8fd17effcb2561ee90876098",
-   "pages": 14346
+   "size": 1875434,
+   "sha256": "d75f1af7f125eace2a547f1d97e5b1b9fa5b699490575d8c57c85f965379b923",
+   "pages": 14346,
+   "bkz": "f5df70692a04b1fa7fc92ab59c14057c2f44fbee3c6d5f7393d32ffcadc27c58",
+   "bkz_size": 2592851,
+   "words": "93b2c69e454d65ff1d7f5ef4e05e12b0a9a95481d5e649eeb0a58ee7ee58f6d6",
+   "words_size": 1158193
   },
   {
    "id": 21113,
    "name": "الأوسط في السنن والإجماع والاختلاف - ت حنيف",
    "file": "21113.byb",
-   "size": 1305911,
-   "sha256": "f75e59995ba6e84d42aaad5cef725985112485dda3e0c4b09ae4668ebc4c262c",
-   "pages": 2250
+   "size": 507545,
+   "sha256": "6f26cfa98442c7ae48de7552b64f5b1e2142e70ecdf3a65e75f1622f2852f850",
+   "pages": 2250,
+   "bkz": "901984bfe12cebdb0ef1c4c3356e779162f93196e239a43c3190ab280d548613",
+   "bkz_size": 583221,
+   "words": "5d445e40d7ecb418b55002edb18f6d504d6747bd2edb40e9f10a9a2828bc3abb",
+   "words_size": 400687
   },
   {
    "id": 21487,
    "name": "مسائل الإمام أحمد رواية أبي داود السجستاني",
    "file": "21487.byb",
-   "size": 299690,
-   "sha256": "5bb878bed76e7e6be104594aff5dc78cb6e3a2aa283f95f9eb7f9420553b8209",
-   "pages": 451
+   "size": 99326,
+   "sha256": "a4ea1d800d0e824e352ea6ad921a1826c5a7100d1d67bf8531f5e4880fe21f2b",
+   "pages": 451,
+   "bkz": "681ff61f24ddcc186678e98487f33148da05ec4e9881cc42bcbfd75ef58e7c82",
+   "bkz_size": 106338,
+   "words": "3ee2dbebe7d0a3b6c0feddc35e5ee767f7491303b5d90e17709eedee65779d77",
+   "words_size": 111266
   },
   {
    "id": 21537,
    "name": "مجموع فتاوى ومقالات متنوعة - ابن باز",
    "file": "21537.byb",
-   "size": 7126142,
-   "sha256": "b2ced3662129803f480cc2792b5d24cb61e00b9760701c6afd7d5faa0a0b2b3f",
-   "pages": 16222
+   "size": 2622277,
+   "sha256": "a47a52c58e0956367b9b0c0c7274429d82929b9f02618d7a0986e1efabbba058",
+   "pages": 16222,
+   "bkz": "1e7c90ecdef4c061e08880df566366c473ff5b2978344440ce976663dd58c675",
+   "bkz_size": 3623987,
+   "words": "c80073c610ac5b70985c8cedf781704a38c03f7a3a056495d223641569ce0fb8",
+   "words_size": 2088054
   },
   {
    "id": 21604,
    "name": "الشرح الكبير للشيخ الدردير وحاشية الدسوقي",
    "file": "21604.byb",
-   "size": 4065436,
-   "sha256": "520587fdb876d112956532cd6ab55ecb54da03875bb1d8711327cc9ee547bb47",
-   "pages": 2130
+   "size": 2433181,
+   "sha256": "b29d5a6fea3a6288d5978054356c3824dfc877fdfe638b3150f5275f70572f95",
+   "pages": 2130,
+   "bkz": "225f7d22f293ecb9dbdf4d63bce068f04d9b2b78018e575363a66c61430582c3",
+   "bkz_size": 2792449,
+   "words": "8559185bc1119ae6110cbdd61595c2a9824fc39e5a5eac1927cf4963c5c64567",
+   "words_size": 1095828
   },
   {
    "id": 21613,
    "name": "حاشية ابن عابدين = رد المحتار - ط الحلبي",
    "file": "21613.byb",
-   "size": 6258125,
-   "sha256": "f001f17717f7ef1c0ca0c10bd6038afb3f70a9dbe68828631c928464b7a926fd",
-   "pages": 4257
+   "size": 3618442,
+   "sha256": "3b31ed4bf6b7230321975c775815e143ae87b30c14af6d20ac9aba6992219062",
+   "pages": 4257,
+   "bkz": "cca45ede0c338ba3e4a5da82320445a6a920784f93fb876c057b54449cba2984",
+   "bkz_size": 4237483,
+   "words": "a147242027bcd861c7d78e902364d35fd27253672bd64a660e56741bd8beeba3",
+   "words_size": 1686981
   },
   {
    "id": 21642,
    "name": "كشاف القناع عن متن الإقناع - ت مصيلحي",
    "file": "21642.byb",
-   "size": 3505775,
-   "sha256": "0a1e8ac43502a1402ba6bc71489004fc8f048a431d467585523124b22d6943a7",
-   "pages": 3210
+   "size": 1822258,
+   "sha256": "50efd68739a649f9328e7b2cfb1a7e61a057ffbe7d330839c1d1dc6e74fa3241",
+   "pages": 3210,
+   "bkz": "ed31f93b747aedc4665a53c657dc6c37ea28fcf580b8045f7b7ea30bbb1de6fb",
+   "bkz_size": 2119874,
+   "words": "7ba900b30444f63391a21e85c0d038bd8c72e1bfa291342185382894835b79d4",
+   "words_size": 1130087
   },
   {
    "id": 21662,
    "name": "تحفة الأحوذي",
    "file": "21662.byb",
-   "size": 4207316,
-   "sha256": "4570f5ba490fbc30d4a2a3e7b0e77401f6162933a71c6887f123bdee6606743c",
-   "pages": 4874
+   "size": 1965264,
+   "sha256": "38b68d856a3bd236162e81d6959ae04ae3d382f0354229fe73b826dfb943742c",
+   "pages": 4874,
+   "bkz": "5d24102ac21882ea9f39e6de4e937343b539862712cc0e3ab55de62b7acdd008",
+   "bkz_size": 2401976,
+   "words": "647fbe508ff9838fff221178a0f1ce7a013184866d37a637ee450520641f8d15",
+   "words_size": 1348300
   },
   {
    "id": 21731,
    "name": "الكافي في فقه الإمام أحمد",
    "file": "21731.byb",
-   "size": 1337892,
-   "sha256": "3b9b305ce9e81d0a2c353932a5d0678bea6f3c3c3ce37ca3b547dd9eb4d0d087",
-   "pages": 1486
+   "size": 591322,
+   "sha256": "018382f4ed92aa783a462b3a6637853c4766cad7feb71a83b2c479252a727b68",
+   "pages": 1486,
+   "bkz": "09f0ee36674df87b7a0c6b6ee4669b1aca376d81ec3d9dab26757d3f53307f7b",
+   "bkz_size": 669597,
+   "words": "8ad597622644c3800a14e53ec28247a9c4f785d369a2b41373d2cb3703ddfa74",
+   "words_size": 530972
   },
   {
    "id": 21739,
    "name": "بداية المجتهد ونهاية المقتصد",
    "file": "21739.byb",
-   "size": 973016,
-   "sha256": "fb5b7b3e518eb35dc75f48667ae9a7dabd65ec83e13bb30b391218d267c13647",
-   "pages": 945
+   "size": 457827,
+   "sha256": "4a2671fe66be32ef81aa617f69ff2dbc54e5ac5b0a7b7ed89388f8e53310d9d9",
+   "pages": 945,
+   "bkz": "0990d9e301809aa8e33d3b75bb43af0b5061adca0db70b8d28078f396f03e01a",
+   "bkz_size": 513992,
+   "words": "47f6a27193cec90e0511b995c0a36c162ac388a1b0ffe28609900dc31d97b9ef",
+   "words_size": 329936
   },
   {
    "id": 21744,
    "name": "فتح القدير للكمال بن الهمام - ط الحلبي",
    "file": "21744.byb",
-   "size": 3901154,
-   "sha256": "9a8b0ac25df936abe9163e26823e06a2573c3ea8d71c78017cfdf75790f48795",
-   "pages": 3611
+   "size": 2103380,
+   "sha256": "6b6dc439d87d770cab923267a4a6ed42260340273360ecaeb7989d2991d2882b",
+   "pages": 3611,
+   "bkz": "8d2abbe2c75fa39cdc457418960464d014339f34fa8611cd2435dfa03db6d333",
+   "bkz_size": 2456727,
+   "words": "3d99e4968b09a34aad09eabd478b3183a338b1b929a0ef6a057f48ab0ef6a149",
+   "words_size": 1197786
   },
   {
    "id": 21816,
    "name": "صفة صلاة النبي صلى الله عليه وسلم - العثيمين",
    "file": "21816.byb",
-   "size": 44668,
-   "sha256": "0165d862fd3ce7cc878fe3b15c0df26f9b96f6781c31e2fed4304888d4da3f04",
-   "pages": 14
+   "size": 5411,
+   "sha256": "8c0432ad385d08e3bfdb606afffeee4cc9db83cf7f8585c77e47e488f2a6ae0f",
+   "pages": 14,
+   "bkz": "3f0c679409f417db60a4da170d1dad3c432e82d8d816d4e2739a471b8ceb3c4b",
+   "bkz_size": 5292,
+   "words": "013a8535f97e1ffd9914d2ad8e2f31447c28851be493c3fd8c130991bf816f0e",
+   "words_size": 11892
   },
   {
    "id": 23619,
    "name": "زاد المسير في علم التفسير",
    "file": "23619.byb",
-   "size": 3243469,
-   "sha256": "8d50cadf2d11b8894d329fee0f86279f2cd011dd9769ab3c4dfe2a9cc29e2bdf",
-   "pages": 2311
+   "size": 1434575,
+   "sha256": "60c26adb73063e32013289b57dc707f005e7c60ac3843667bb7e9f309a4190f3",
+   "pages": 2311,
+   "bkz": "a46dfde5c2020c445036784a174359a1d9fad503b86f612592c60d921e686be9",
+   "bkz_size": 1801142,
+   "words": "cb36181621064fded777a626c1b591675ddab9d5e2516a587d8437caf58f3753",
+   "words_size": 1064389
   },
   {
    "id": 28107,
    "name": "موطأ مالك - رواية يحيى - ت الأعظمي",
    "file": "28107.byb",
-   "size": 1550561,
-   "sha256": "0b73d997134003539c9e1927bf13c09bbbefc9041210112a60d59f1d539a01fe",
-   "pages": 4600
+   "size": 540372,
+   "sha256": "b85be431376f4e8d3be89eee7bd157b950549848bb87b51f14770dec7dac94f3",
+   "pages": 4600,
+   "bkz": "936bb2176648018f7c9df60bd7d4a1c1e6a9c51d9e301b80b5336a0c41cbe942",
+   "bkz_size": 666222,
+   "words": "5d53ba46485335b090a8e6f53ce11120544c85b6965f73609e11cc71d8ab8143",
+   "words_size": 506073
   },
   {
    "id": 29558,
    "name": "فتح ذي الجلال والإكرام بشرح بلوغ المرام ط المكتبة الإسلامية",
    "file": "29558.byb",
-   "size": 3561598,
-   "sha256": "59beae2fcc4ef7848276e5e61a28849e66b56b888aecaf6e3e657ed2f4bd0aa9",
-   "pages": 3515
+   "size": 1800100,
+   "sha256": "5e360de30e3090b31f32df21cbe698c19471fe6d98478b8bb32b0b2c4e94dcfd",
+   "pages": 3515,
+   "bkz": "065bc6a5a137ac85a2ce1a9174f6329c02e1993409562b8ae9a8dfd4ec9ce893",
+   "bkz_size": 2069921,
+   "words": "c03eb07d6f10d7124b029e1b6463f920447858385d3f518c10628ec0d4fb3443",
+   "words_size": 1165430
   },
   {
    "id": 30186,
    "name": "تفسير ابن جزي التسهيل لعلوم التنزيل - ط طيبة الخضراء",
    "file": "30186.byb",
-   "size": 1828868,
-   "sha256": "5fdd640b06024902826a4c0313602f8ad7dafa31f9f55a976abe06c121617d34",
-   "pages": 3030
+   "size": 742716,
+   "sha256": "7261b179ef47fb427ea234a51d2b43512cd3ccf1bd5956ba87db86653f6b846c",
+   "pages": 3030,
+   "bkz": "2540fdab09743a06ba86e24fd4c60742fedc0adb51d2c18b374c222a8267a6c5",
+   "bkz_size": 936808,
+   "words": "43a2bc8231fd7caf5cbffe3c8d7862a4e39f484c7d7876a809593b7c51f598e6",
+   "words_size": 665596
   },
   {
    "id": 119492,
    "name": "الإشراف على مذاهب العلماء لابن المنذر",
    "file": "119492.byb",
-   "size": 1549807,
-   "sha256": "af9b98abfe412a8df8f7b79ec69e1a7c05c75528e7e59c24b5f2bac03007c5e0",
-   "pages": 2857
+   "size": 540804,
+   "sha256": "6a36f2eec30d445b46db562c1f2f0028d6975628cd580eadb1543e47aaeb79dc",
+   "pages": 2857,
+   "bkz": "0bf18585b4b0f54d8bc5db29b7a0e287a00f019978e74b3bb654a2a27680cb09",
+   "bkz_size": 608147,
+   "words": "726945eb564cd27aa3282168844e20174c898fbc518fae1d0303aa99b4271005",
+   "words_size": 476647
   },
   {
    "id": 122406,
    "name": "إكمال المعلم بفوائد مسلم",
    "file": "122406.byb",
-   "size": 4573749,
-   "sha256": "2bc44814b4ce84d7b0e84e5c02626c6658039a1ad65c12c639790dc7263170c4",
-   "pages": 5028
+   "size": 2252073,
+   "sha256": "a93ab47d83703163094a920c3fa83c9815b4db08e3c45727911ccfb5c2099371",
+   "pages": 5028,
+   "bkz": "be377d70e2f1d2ebf5b8641d427c1592396cb0532b104a17b3e062f08ebbc41d",
+   "bkz_size": 2634963,
+   "words": "b3256cd65d39439e943b6832d21b85649acbcac152e0e1e5d3e0ff176fe6fcf8",
+   "words_size": 1440301
   }
  ]
 }
